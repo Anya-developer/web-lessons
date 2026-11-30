@@ -1,0 +1,17 @@
+/* Задаем базовый размер шрифта для всей страницы */ 
+.container { 
+    width: 960px;
+    margin: 0 auto; 
+    padding: 20px;
+    background-color: #f5f5f5; 
+} 
+
+h1, p { 
+    margin: 0 0 20px; 
+    font-size: 16px;
+} 
+
+/* Media query для устройств с шириной экрана меньше 768px */ 
+@media screen and (max-width: 48rem) {
+   
+}

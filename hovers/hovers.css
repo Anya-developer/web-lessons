@@ -1,0 +1,237 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f5f7fa;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+}
+
+h1{ 
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.wrapper{
+    width: 800px;
+    margin: 10vh auto;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Общие стили для ссылок */
+
+a{
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none; 
+}
+
+/* Общие стили для кнопок */
+
+button {
+    padding: 20px 50px;
+    transition: 0.5s;
+    font-size: 18px;
+    border-radius: 50px;
+    color: #ffffff;
+    cursor: pointer;
+    border: none;
+}
+
+/* Кнопка меняет цвет */
+
+.button-first {
+    background-color: rgb(55, 43, 226);
+}
+
+.button-first:hover {
+    background-color: rgb(32, 24, 150);
+}
+
+/* Кнопка увеличивается */
+
+.button-second {
+    background: linear-gradient(105deg, #703FE4 0%, #C44BEC 50%, #E425BE 100%);
+}
+
+.button-second:hover {
+    transform: scale(1.1);
+}
+
+/* Кнопка подпрыгивает */  
+
+.button-third {  
+    background: linear-gradient(45deg, #FF9966, #FF5E62);
+}
+
+.button-third:hover {
+    transform: translateY(-10px);
+}
+
+/* Кнопка прокручивается */  
+
+.button-fourth {  
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    background: linear-gradient(135deg, rgb(1, 146, 174) 5%, rgb(120, 255, 214) 95%);
+}
+
+.button-fourth:hover {
+    transform: rotate(360deg);
+}
+
+/* Добавление тени */
+
+.card1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    font-size: 20px;
+    color: #ffffff;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #56CCF2, #2F80ED);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card1:hover{
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Эффект переворота карточки */
+
+.card2{
+    font-size: 20px;
+    width: 200px;
+    height: 300px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.card2-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card2-front,
+.card2-back {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+}
+
+.card2-front {
+  border: 4px solid #703FE4;
+}
+
+.card2-back {
+  background-color: #703FE4;
+  color: #ffffff;
+  transform: rotateY(180deg);
+}
+
+.card2:hover .card2-wrapper {
+  transform: rotateY(180deg);
+}
+
+/* Эффект "filter" */
+
+.card3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    font-size: 20px;
+    background: linear-gradient(180deg, #ffa9c6, #f434e2);
+    color: #ffffff;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    filter: blur(6px);
+    cursor: pointer;
+}
+
+.card3:hover{
+    filter: blur(0)
+}
+
+/* Эффект подчеркивания текста */
+
+.hover-underline { 
+    position: relative; 
+    font-size: 16px;
+    text-decoration: none; 
+    color: #0077CC; 
+} 
+
+.hover-underline::before { 
+    content: ''; 
+    position: absolute; 
+    bottom: 0; 
+    left: 0; 
+    width: 0; 
+    height: 3px; 
+    background-color: #0077CC; 
+    transition: width 0.3s; 
+} 
+
+.hover-underline:hover::before { 
+    width: 100%; 
+}
+
+/* Ссылка меняет цвет */
+
+.hover-color { 
+    font-size: 16px;
+    text-decoration: none; 
+    color: #0f6407; 
+    transition: 0.3s; 
+} 
+
+.hover-color:hover { 
+    color: #ffae00; 
+}
+
+/* Ссылка изменяет размер */
+
+.hover-transform { 
+    color: #db1f5b; 
+    transition: 0.3s; 
+} 
+
+.hover-transform:hover { 
+    transform: scale(1.1);
+}
